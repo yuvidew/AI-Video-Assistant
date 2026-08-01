@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Optional: Ignore all .env variants
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local runtime output
+downloads/
+ui/uploads/
+*.log
+
+# Local vector database
+vector_db/
+
+# Tool caches
+.uv-cache/
+
+# Editor settings
+.vscode/
